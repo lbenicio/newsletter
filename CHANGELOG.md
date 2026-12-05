@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Expose lightweight `/health`, `/health/ping`, and `/health/version` endpoints.
+- Keep the version endpoint synchronized when preparing semantic releases.
+
 ### Changed
 
 - Use theme `v0.7.1`, including the production Google Ads tag integration.
