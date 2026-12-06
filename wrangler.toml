@@ -8,7 +8,7 @@ routes = [{ pattern = "newsletter.lbenicio.dev", custom_domain = true }]
 
 [vars]
 APP_NAME = "newsletter"
-APP_VERSION = "2.0.10"
+APP_VERSION = "2.1.0"
 
 [assets]
 directory = "./public"
